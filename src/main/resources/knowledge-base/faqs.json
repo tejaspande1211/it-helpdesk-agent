@@ -1,0 +1,39 @@
+
+[
+  {
+    "id": "FAQ001",
+    "category": "VPN",
+    "question": "How do I connect to the company VPN?",
+    "answer": "Open the company VPN client, enter your company credentials, select the company VPN server, and click Connect. Complete MFA verification if prompted."
+  },
+  {
+    "id": "FAQ002",
+    "category": "VPN",
+    "question": "What should I do if my VPN connection fails?",
+    "answer": "Check your internet connection, restart the VPN client, and try connecting again. If the issue continues, raise an IT support ticket with the error message."
+  },
+  {
+    "id": "FAQ003",
+    "category": "Password",
+    "question": "How can I reset my company password?",
+    "answer": "Use the company's official password reset portal. Verify your identity using the configured verification method and follow the instructions to create a new password."
+  },
+  {
+    "id": "FAQ004",
+    "category": "Email",
+    "question": "What should I do if Outlook is not syncing?",
+    "answer": "Check your internet connection, restart Outlook, and verify that Work Offline mode is disabled. If synchronization still fails, contact IT support."
+  },
+  {
+    "id": "FAQ005",
+    "category": "Hardware",
+    "question": "What should I do if my laptop is not turning on?",
+    "answer": "Connect the laptop to its power adapter and check the charging indicator. Hold the power button for approximately 10 seconds, release it, and try turning it on again. If it still does not start, raise an IT support ticket."
+  },
+  {
+    "id": "FAQ006",
+    "category": "Network",
+    "question": "What should I do if my laptop WiFi keeps disconnecting?",
+    "answer": "Restart your laptop and WiFi router if possible. Forget the company WiFi network and reconnect using your credentials. Update the WiFi adapter driver. If the issue continues, raise an IT support ticket."
+  }
+]

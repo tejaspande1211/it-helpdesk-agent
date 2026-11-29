@@ -1,0 +1,75 @@
+
+### 1. Create ticket
+POST http://localhost:8080/api/tickets
+Content-Type: application/json
+
+{
+  "title": "Laptop Wi-Fi issue",
+  "description": "My laptop disconnects from Wi-Fi frequently."
+}
+
+### 2. Get ticket
+GET http://localhost:8080/api/tickets/TKT-B93F0C10
+
+### 3. Get ticket history
+GET http://localhost:8080/api/tickets/TKT-B93F0C10/history
+
+### 4. Update status to ASSIGNED
+PATCH http://localhost:8080/api/tickets/TKT-B93F0C10/status
+Content-Type: application/json
+
+{
+  "status": "ASSIGNED"
+}
+
+### 5. Update status to IN_PROGRESS
+PATCH http://localhost:8080/api/tickets/TKT-B93F0C10/status
+Content-Type: application/json
+
+{
+  "status": "IN_PROGRESS"
+}
+
+### 6. Update status to RESOLVED
+PATCH http://localhost:8080/api/tickets/TKT-B93F0C10/status
+Content-Type: application/json
+
+{
+  "status": "RESOLVED"
+}
+
+### 7. Update status to CLOSED
+PATCH http://localhost:8080/api/tickets/TKT-B93F0C10/status
+Content-Type: application/json
+
+{
+  "status": "CLOSED"
+}
+
+### 8. Test invalid transition
+PATCH http://localhost:8080/api/tickets/TKT-B93F0C10/status
+Content-Type: application/json
+
+{
+  "status": "RAISED"
+}
+
+### 9. Test invalid ticket reference
+GET http://localhost:8080/api/tickets/TKT-DOES-NOT-EXIST
+
+### 10. Test validation
+POST http://localhost:8080/api/tickets
+Content-Type: application/json
+
+{
+  "title": " ",
+  "description": ""
+}
+
+###11.invalid status transition.
+PATCH http://localhost:8080/api/tickets/TKT-B93F0C10/status
+Content-Type: application/json
+
+{
+"status": "RAISED"
+}

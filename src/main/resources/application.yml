@@ -1,0 +1,6 @@
+spring:
+  ai:
+    openai:
+      chat:
+        extra-body:
+          include_reasoning: false
